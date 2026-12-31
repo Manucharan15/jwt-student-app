@@ -7,7 +7,7 @@ require("dotenv").config();
 const app = express();
  
 app.use(cors({
-    origin: "http://jwt-student-app-frontend-beta.vercel.app"
+    origin: "https://jwt-student-app-frontend-beta.vercel.app"
 }));
 app.use(express.json());
  
